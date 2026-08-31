@@ -38,9 +38,9 @@ library(haven)
 This R Markdown file lives in the `code` folder. The `..` below means "go up one folder" to the main workshop folder.
 
 ```{r define-paths}
-relative_path <- "../data/raw"
-processed_path <- "../data/processed"
-figure_path <- "../outputs/figures"
+relative_path <- "NHANES_workshop/data/raw"
+processed_path <- "NHANES_workshop/data/processed"
+figure_path <- "NHANES_workshop/outputs/figures"
 
 relative_path
 ```
